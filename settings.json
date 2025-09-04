@@ -10,6 +10,7 @@
   "editor.stickyScroll.enabled": false,
   "workbench.iconTheme": "vscode-icons",
   "workbench.editor.empty.hint": "hidden",
+  "editor.wordWrap": "on",
 
   // Terminal
   "terminal.integrated.fontSize": 14,
